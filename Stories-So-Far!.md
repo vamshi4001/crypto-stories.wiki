@@ -50,41 +50,13 @@ middlemen which ultimately leads to lower costs for the user.
 **Use-cases of Decentralization**
 
 1.  Identity
-1.  Computing Power / Storage
-1.  Social Media
-1.  Rights Management
-1.  Managing Companies
-1.  Raising Capital and many more…
+2.  Computing Power / Storage
+3.  Social Media
+4.  Rights Management
+5.  Managing Companies
+6.  Raising Capital and many more…
 
 *****
-
-> Follow me on [Twitter](https://twitter.com/confusedcoin) for updates regarding
-> Cryptocurrency & Blockchain.
-
-*****
-
-If you found this article useful, feel free to leave at a tip of any amount at
-these addresses:
-
-* BTC: 1P8ZCe4vUBCzd4eVCvfXYtYJ9HP1gbe38f
-* ETH: 0xc347018DbfCFFBa91872635AC4CFc0521359A420
-
-* [Blockchain](https://hackernoon.com/tagged/blockchain?source=post)
-* [Bitcoin](https://hackernoon.com/tagged/bitcoin?source=post)
-* [Ethereum](https://hackernoon.com/tagged/ethereum?source=post)
-* [Investing](https://hackernoon.com/tagged/investing?source=post)
-* [Decentralization](https://hackernoon.com/tagged/decentralization?source=post)
-
-By clapping more or less, you can signal to us which stories really stand out.
-
-### [Vamshi Vangapally](https://hackernoon.com/@vvkr)
-
-Blockchain | UI/UX | Investments
-
-### [Hacker Noon](https://hackernoon.com/?source=footer_card)
-
-how hackers start their afternoons.
-
 
 # 100 Cryptocurrencies described in 4 words or less
 
@@ -94,146 +66,112 @@ thought it’s good to cover it in
 [https://medium.com/confused-coin](https://medium.com/confused-coin) and hence
 replicating it. Hope you find it informational.
 
-             | BTC   | Digital gold                             
-            | ETH   | Programmable contracts and money         
-     
-        | BCH   | Bitcoin clone                            
-              | XRP   | Enterprise payment settlement network    
-            | LTC   | Faster Bitcoin                           
-                | DASH  | Privacy-focused Bitcoin clone            
-                 | NEO   | Chinese-market Ethereum                  
-                 | XEM   | Batteries-included digital assets        
-              | XMR   | Private digital cash                     
-     
-    | ETC   | Ethereum clone                           
-                | MIOTA | Internet-of-things payments              
-                | QTUM  | Ethereum contracts on Bitcoin            
-             | OMG   | Banking, remittance, and exchange        
-               | ZEC   | Private digital cash                     
-          | BCC   | Madoff-like investment fund              
-                | LSK   | Decentralized applications in JavaScript 
-             | ADA   | Layered currency and contracts           
-              | USDT  | Price = 1 USD                            
-     
-      | XLM   | Digital IOUs                             
-                 | EOS   | Decentralized applications on WebAssembly
-              | HSR   | Blockchain switchboard                   
-               | WAVES | Decentralized exchange and crowdfunding  
-             | STRAT | Decentralized applications in C#         
-              | KMD   | Decentralized ICOs                       
-                 | ARK   | Blockchain switchboard                   
-         | ETN   | Monero clone                             
-            | BCN   | Privacy-focused cryptocurrency           
-               | STEEM | Reddit with money voting                 
-               | ARDR  | Blockchain for spawning blockchains      
-     
-        | BNB   | Pay Binance exchange fees                
-               | REP   | Decentralized prediction market          
-            | PPT   | Invoice trading futures                  
-              | DCR   | Bitcoin with alternative governance      
-                | PAY   | Cryptocurrency credit card               
-        | MAID  | Rent disk space                          
-         | BTCD  | Zcoin close                              
-           | BTS   | Decentralized exchange                   
-               | GNT   | Rent other people's computers            
-                | PIVX  | Inflationary Dash clone                  
-                 | GAS   | Pay fees on Neo                          
-                | TRX   | In-app-purchases                         
-            | VTC   | Bitcoin clone                            
-            | MONA  | Japanese Dogecoin                        
-              | FCT   | Decentralized record keeping             
-     
-     | BAT   | Decentralized ad network                 
-                | SALT  | Cryptocurrency-backed loans              
-     
-       | KNC   | Decentralized exchange                   
-            | DOGE  | Serious meme bitcoin clone               
-            | DGD   | Organisation manages tokenized gold      
-          | VERI  | Vaporware                                
-              | WTC   | IoT Blockchain                           
-         | SNGLS | Decentralized Netflix                    
-               | BTM   | Physical assets as tokens                
-     
-      | GBYTE | Decentralized database and currency      
-         | GAME  | Video game currency                      
-     
-       | ETP   | Chinese Ethereum plus identity           
-            | GXS   | Decentralized Chinese Equifax            
-             | SYS   | Decentralized marketplace                
-             | SC    | Rent disk space                          
-              | SNT   | Decentralized application browser        
-                  | ZRX   | Decentralized exchange                   
-               | XVG   | Privacy Dogecoin                         
-               | LKK   | Digital asset exchange                   
-               | CVC   | Identity and Authentication App          
-            | BLOCK | Decentralized exchange                   
-               | MTL   | Payments with rewards program            
-             | ICN   | Digital asset investment funds           
-           | AE    | Decentralized apps (prototype)           
-            | DGB   | Faster Bitcoin                           
-              | BNT   | Token Index Funds                        
-     
-        | RCN   | Co-signed Cryptocurrency Loans           
-            | ATM   | Advertising network                      
-              | GNO   | Decentralized prediction market          
-             | VEN   | Supply chain item IDs                    
-                | PURA  | Cryptocurrency                           
-             | PART  | Privacy marketplace and chat             
-     
-       | KCS   | Profit-sharing exchange fees             
-           | BQX   | Mint for cryptocurrency investments      
-             | FUN   | Decentralized casino                     
-           | LINK  | External data for contracts              
-     
-        | POWR  | Airbnb for electricity                   
-                 | NXT   | Cryptocurrency and marketplace           
-              | MCO   | Cryptocurrency credit card               
-           | CNX   | Zerocoin clone                           
-                | MCAP  | Mining investment fund                   
-               | STORJ | Rent disk space                          
-             | ZEN   | Privacy-focused Bitcoin clone            
-               | NXS   | Bitcoin clone                            
-              | NEBL  | Decentralized application platform       
-          | ZSC   | Decentralized insurance                  
-     
-    | DATA  | Real-time data marketplace               
-               | XZC   | Private digital cash                     
-     
-            | NAV   | Bitcoin with private transactions        
-                | ADX   | Advertising exchange                     
-     
-        | OTN   | Decentralized exchange                   
-           | SMART | Zcoin clone with rewards                 
-             | BDL   | Bitcoin clone                            
-            | LRC   | Decentralized exchange                   
-            | EDG   | Decentralized casino                     
-            | FAIR  | Bitcoin that rewards savers
+Name            | Sym.  | Description                              
+----------------|-------|------------------------------------------
+Bitcoin         | BTC   | Digital gold                             
+Ethereum        | ETH   | Programmable contracts and money         
+Bitcoin Cash    | BCH   | Bitcoin clone                            
+Ripple          | XRP   | Enterprise payment settlement network    
+Litecoin        | LTC   | Faster Bitcoin                           
+Dash            | DASH  | Privacy-focused Bitcoin clone            
+NEO             | NEO   | Chinese-market Ethereum                  
+NEM             | XEM   | Batteries-included digital assets        
+Monero          | XMR   | Private digital cash                     
+Ethereum Classic| ETC   | Ethereum clone                           
+IOTA            | MIOTA | Internet-of-things payments              
+Qtum            | QTUM  | Ethereum contracts on Bitcoin            
+OmiseGO         | OMG   | Banking, remittance, and exchange        
+Zcash           | ZEC   | Private digital cash                     
+BitConnect      | BCC   | Madoff-like investment fund              
+Lisk            | LSK   | Decentralized applications in JavaScript 
+Cardano         | ADA   | Layered currency and contracts           
+Tether          | USDT  | Price = 1 USD                            
+Stellar Lumens  | XLM   | Digital IOUs                             
+EOS             | EOS   | Decentralized applications on WebAssembly
+Hshare          | HSR   | Blockchain switchboard                   
+Waves           | WAVES | Decentralized exchange and crowdfunding  
+Stratis         | STRAT | Decentralized applications in C#         
+Komodo          | KMD   | Decentralized ICOs                       
+Ark             | ARK   | Blockchain switchboard                   
+Electroneum     | ETN   | Monero clone                             
+Bytecoin        | BCN   | Privacy-focused cryptocurrency           
+Steem           | STEEM | Reddit with money voting                 
+Ardor           | ARDR  | Blockchain for spawning blockchains      
+Binance Coin    | BNB   | Pay Binance exchange fees                
+Augur           | REP   | Decentralized prediction market          
+Populous        | PPT   | Invoice trading futures                  
+Decred          | DCR   | Bitcoin with alternative governance      
+TenX            | PAY   | Cryptocurrency credit card               
+MaidSafeCoin    | MAID  | Rent disk space                          
+BitcoinDark     | BTCD  | Zcoin close                              
+BitShares       | BTS   | Decentralized exchange                   
+Golem           | GNT   | Rent other people's computers            
+PIVX            | PIVX  | Inflationary Dash clone                  
+Gas             | GAS   | Pay fees on Neo                          
+TRON            | TRX   | In-app-purchases                         
+Vertcoin        | VTC   | Bitcoin clone                            
+MonaCoin        | MONA  | Japanese Dogecoin                        
+Factom          | FCT   | Decentralized record keeping             
+Basic Attention | BAT   | Decentralized ad network                 
+SALT            | SALT  | Cryptocurrency-backed loans              
+Kyber Network   | KNC   | Decentralized exchange                   
+Dogecoin        | DOGE  | Serious meme bitcoin clone               
+DigixDAO        | DGD   | Organisation manages tokenized gold      
+Veritaseum      | VERI  | Vaporware                                
+Walton          | WTC   | IoT Blockchain                           
+SingularDTV     | SNGLS | Decentralized Netflix                    
+Bytom           | BTM   | Physical assets as tokens                
+Byteball Bytes  | GBYTE | Decentralized database and currency      
+GameCredits     | GAME  | Video game currency                      
+Metaverse ETP   | ETP   | Chinese Ethereum plus identity           
+GXShares        | GXS   | Decentralized Chinese Equifax            
+Syscoin         | SYS   | Decentralized marketplace                
+Siacoin         | SC    | Rent disk space                          
+Status          | SNT   | Decentralized application browser        
+0x              | ZRX   | Decentralized exchange                   
+Verge           | XVG   | Privacy Dogecoin                         
+Lykke           | LKK   | Digital asset exchange                   
+Civic           | CVC   | Identity and Authentication App          
+Blocknet        | BLOCK | Decentralized exchange                   
+Metal           | MTL   | Payments with rewards program            
+Iconomi         | ICN   | Digital asset investment funds           
+Aeternity       | AE    | Decentralized apps (prototype)           
+DigiByte        | DGB   | Faster Bitcoin                           
+Bancor          | BNT   | Token Index Funds                        
+Ripio Credit    | RCN   | Co-signed Cryptocurrency Loans           
+ATMChain        | ATM   | Advertising network                      
+Gnosis          | GNO   | Decentralized prediction market          
+VeChain         | VEN   | Supply chain item IDs                    
+Pura            | PURA  | Cryptocurrency                           
+Particl         | PART  | Privacy marketplace and chat             
+KuCoin Shares   | KCS   | Profit-sharing exchange fees             
+Bitquence       | BQX   | Mint for cryptocurrency investments      
+FunFair         | FUN   | Decentralized casino                     
+ChainLink       | LINK  | External data for contracts              
+Power Ledger    | POWR  | Airbnb for electricity                   
+Nxt             | NXT   | Cryptocurrency and marketplace           
+Monaco          | MCO   | Cryptocurrency credit card               
+Cryptonex       | CNX   | Zerocoin clone                           
+MCAP            | MCAP  | Mining investment fund                   
+Storj           | STORJ | Rent disk space                          
+ZenCash         | ZEN   | Privacy-focused Bitcoin clone            
+Nexus           | NXS   | Bitcoin clone                            
+Neblio          | NEBL  | Decentralized application platform       
+Zeusshield      | ZSC   | Decentralized insurance                  
+Streamr DATAcoin| DATA  | Real-time data marketplace               
+ZCoin           | XZC   | Private digital cash                     
+NAV Coin        | NAV   | Bitcoin with private transactions        
+AdEx            | ADX   | Advertising exchange                     
+Open Trading    | OTN   | Decentralized exchange                   
+SmartCash       | SMART | Zcoin clone with rewards                 
+Bitdeal         | BDL   | Bitcoin clone                            
+Loopring        | LRC   | Decentralized exchange                   
+Edgeless        | EDG   | Decentralized casino                     
+FairCoin        | FAIR  | Bitcoin that rewards savers
 
 Coin ranking from [coinmarketcap.com](https://coinmarketcap.com/).
 
-*****
 
-If you found this article useful, feel free to leave at a tip of any amount at
-these addresses:
-
-* BTC: 1P8ZCe4vUBCzd4eVCvfXYtYJ9HP1gbe38f
-* ETH: 0xc347018DbfCFFBa91872635AC4CFc0521359A420
-
-* [Blockchain](https://medium.com/tag/blockchain?source=post)
-* [Bitcoin](https://medium.com/tag/bitcoin?source=post)
-* [Cryptocurrency](https://medium.com/tag/cryptocurrency?source=post)
-* [Gold](https://medium.com/tag/gold?source=post)
-* [Investment](https://medium.com/tag/investment?source=post)
-
-By clapping more or less, you can signal to us which stories really stand out.
-
-### [Vamshi Vangapally](https://medium.com/@vvkr)
-
-Blockchain | UI/UX | Investments
-
-### [Confused Coin](https://medium.com/confused-coin?source=footer_card)
-
-List of articles to help beginners get started with cryptocurrency
 # Phuck Phishing & Be Secure While Using MyEtherWallet
 
 It’s been increasingly becoming important to be aware of internet attacks who’s
@@ -412,27 +350,6 @@ MyEtherWallet](https://myetherwallet.github.io/knowledge-base/)
 
 *****
 
-If you found this article useful, feel free to leave at a tip of any amount at
-these addresses:
-
-* BTC: 1P8ZCe4vUBCzd4eVCvfXYtYJ9HP1gbe38f
-* ETH: 0xc347018DbfCFFBa91872635AC4CFc0521359A420
-
-* [Bitcoin](https://hackernoon.com/tagged/bitcoin?source=post)
-* [Ethereum](https://hackernoon.com/tagged/ethereum?source=post)
-* [Myetherwallet](https://hackernoon.com/tagged/myetherwallet?source=post)
-* [Cryptocurrency](https://hackernoon.com/tagged/cryptocurrency?source=post)
-* [ICO](https://hackernoon.com/tagged/ico?source=post)
-
-By clapping more or less, you can signal to us which stories really stand out.
-
-### [Vamshi Vangapally](https://hackernoon.com/@vvkr)
-
-Blockchain | UI/UX | Investments
-
-### [Hacker Noon](https://hackernoon.com/?source=footer_card)
-
-how hackers start their afternoons.
 # How to buy IOTA?
 
 It’s been a common question among the crypto communities. Since we have more
@@ -489,55 +406,6 @@ move to [Binance](https://www.binance.com/?ref=11705133)
 
 *****
 
-Follow me on [Twitter](http://twitter.com/confusedcoin) for updates regarding
-Cryptocurrency & Blockchain.
-
-Head to our website [confusedcoin.com](http://confusedcoin.com/) to make
-yourself knowledgeable on more such topics and keep yourself updated with latest
-news of crypto-world.
-
-* [Bitcoin](https://hackernoon.com/tagged/bitcoin?source=post)
-* [Iota](https://hackernoon.com/tagged/iota?source=post)
-* [Coinbase](https://hackernoon.com/tagged/coinbase?source=post)
-* [Exchange](https://hackernoon.com/tagged/exchange?source=post)
-* [Cryptocurrency](https://hackernoon.com/tagged/cryptocurrency?source=post)
-
-By clapping more or less, you can signal to us which stories really stand out.
-
-### [Vamshi Vangapally](https://hackernoon.com/@vvkr)
-
-Blockchain | UI/UX | Investments
-
-### [Hacker Noon](https://hackernoon.com/?source=footer_card)
-
-how hackers start their afternoons.
-
-IOTA is also making big news these days after the partnership with big companies
-like Microsoft. The concept of IOTA is little confusing for many the people. It
-took a lot of time to find what exactly IOTA is? However, IOTA is meant for
-small payment so it was designed to do micro-payments. That’s why the smallest
-unit is IOTA. But it is very…
-
-Thanks. I used your referal link. You deserve it.
-
-Thank you :)
-
-Very helpful just to buy any coin, thank you very much for this!
-
-Better than that, you can buy IOTA with USD on Bitfinex!
-
-Bitfinex is not accepting customers residing in US. So, Binance was a generic
-way for people located in different countries.
-
-Binance appears to be a scam. Just do a search for “binance scam” and you’ll see
-tons of results. They’ve frozen withdrawals of IOTA for weeks now.
-
-IOTA network seems to be clogged due to it’s sudden popularity. So they have
-suspended the withdrawal. To be clear, I am not backing Binance.
-
-But in general, when a network gets clogged and exchange allows withdrawal —
-they all get stuck and customer complaints increases. To avoid this, exchanges
-generally block the withdrawals when network gets clogged.
 # 3 tips to avoid losses on your Bitcoin
 
 ## Every buy and sell in crypto exchange is driven by FOMO for beginners. Here’s
@@ -602,20 +470,6 @@ and buy again too. However, catch here is — you can’t take out that Bitcoin 
 Ethereum out of Gemini until your funds get cleared via ACH — i.e. 4–6 days. So,
 in a way it gives you freedom of selling if price is falling and buy the dips —
 but you can’t move to other exchanges.
-1.  You can only deposit $500 per 24 hours as an individual. Duh!
+2.  You can only deposit $500 per 24 hours as an individual. Duh!
 
-* [Bitcoin](https://hackernoon.com/tagged/bitcoin?source=post)
-* [Coinbase](https://hackernoon.com/tagged/coinbase?source=post)
-* [Trading](https://hackernoon.com/tagged/trading?source=post)
-* [Ethereum](https://hackernoon.com/tagged/ethereum?source=post)
-* [Cryptocurrency](https://hackernoon.com/tagged/cryptocurrency?source=post)
 
-By clapping more or less, you can signal to us which stories really stand out.
-
-### [Vamshi Vangapally](https://hackernoon.com/@vvkr)
-
-Blockchain | UI/UX | Investments
-
-### [Hacker Noon](https://hackernoon.com/?source=footer_card)
-
-how hackers start their afternoons.
